@@ -1,0 +1,249 @@
+.smi {
+    height: 40px;
+    width: 40px;
+    font-size: 17px;
+    border: 1px solid;
+    border-radius: 50%;
+    text-align: center;
+    margin-right: 5px;
+}
+
+.text-maroon {
+    color: maroon;
+}
+
+.border-dotted {
+    border-bottom: 1px dotted maroon;
+}
+
+.btn-maroon {
+    background-color: maroon;
+    color: white;
+}
+
+.btn-maroon:hover {
+    background-color: maroon;
+    color: white;
+}
+
+.bg-maroon {
+    background-color: maroon;
+    color: white;
+}
+
+#notice {
+    /* max-height: 400px !important; */
+    overflow: hidden;
+    background-color: wheat;
+}
+
+.border-dashed {
+    border: 2px dashed maroon;
+}
+
+.heading::after {
+    position: absolute;
+    content: '';
+    height: 5px;
+    width: 70px;
+    background-color: green;
+    top: 10;
+}
+
+.mentor-card {
+    max-width: 250px;
+    margin: 0px auto;
+    border: 0px;
+    box-shadow: 5px 5px 5px 5px lightgray;
+    transition: 0.3s ease-in-out;
+}
+
+.mentor-card:hover {
+    transform: scale(1.1);
+    box-shadow: 0px 0px 5px 0px lightgray;
+}
+
+.mentor-card .card-body img {
+    box-shadow: 0px 0px 3px 3px lightgray;
+}
+
+#pm {
+    background: linear-gradient(to right, rgba(222, 76, 76, 0.76), rgba(222, 76, 76, 0.76)), url('../images/9.jpg');
+}
+
+#sis {
+    height: 400px;
+    background: linear-gradient(to right, rgba(222, 76, 76, 0.76), rgba(222, 76, 76, 0.76)), url('../images/9.jpg');
+    background-attachment: fixed;
+}
+
+swiper-container {
+    width: 100%;
+    height: 100%;
+}
+
+swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+swiper-slide img {
+    display: block;
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.box {
+    width: 100%;
+    height: 300px;
+    transition: 0.3s ease-in-out;
+    overflow: hidden;
+}
+
+.box img {
+    transition: 0.3s ease-in-out;
+}
+
+.box:hover img {
+    transform: scale(1.1);
+    opacity: .5;
+}
+
+.enq {
+    position: fixed;
+    top: 290px;
+    transform: rotate(90deg);
+    left: -65px;
+    height: 50px;
+    width: 150px;
+    animation: blink 1s infinite;
+}
+
+.adm {
+    position: fixed;
+    top: 540px;
+    transform: rotate(270deg);
+    right: -65px;
+    height: 50px;
+    width: 150px;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0% {}
+
+    50% {
+        background-color: maroon;
+    }
+
+    100% {
+        background-color: orange;
+    }
+
+}
+
+.smif {
+    height: 40px;
+    width: 40px;
+    font-size: 25px;
+    border: 1px solid;
+    border-radius: 50%;
+    text-align: center;
+    background-color: white;
+    margin-right: 5px;
+}
+
+a {
+    text-decoration: none;
+    color: maroon;
+}
+
+a:hover {
+    color: orange;
+}
+
+#ft a {
+    color: white;
+}
+
+#ft a:hover {
+    color: orange
+}
+
+#dev {
+    background-color: rgb(58, 8, 8);
+}
+
+#port {
+    border-radius: 50%;
+    height: 100px;
+    width: 100px;
+    margin: auto;
+}
+
+.soe {
+    height: 100px;
+    width: 100px;
+    color: maroon;
+    font-size: 60px;
+    border: 1px solid maroon;
+    border-radius: 50%;
+    margin: auto;
+}
+
+.soe i {
+    margin-left: 10px;
+}
+
+.soe:hover {
+    background-color: gray;
+}
+
+#sisab {
+    height: 300px;
+    background: linear-gradient(to right, rgba(222, 76, 76, 0.76), rgba(222, 76, 76, 0.76)), url('../images/9.jpg');
+    background-attachment: fixed;
+}
+
+#abd {
+    padding-top: 120px;
+}
+
+.a1h {
+    font-size: 30px;
+    border-bottom: 2px solid maroon;
+}
+
+.borderbottom {
+    border-bottom: 2px solid white;
+}
+
+.borbot {
+    border-bottom: 2px solid rgb(18, 1, 1);
+}
+
+.ac {
+    background-color: gray;
+}
+
+.dropdown-menu {
+    display: none;
+}
+.dropdown-menu :hover{
+    color: lightgreen !important;
+    background-color: maroon;
+}
+#dst:hover .dropdown-menu {
+    margin-left: 100px;
+    display: inline !important;
+}
+.nav-link:hover{
+    color: lightgreen !important;
+}
+/* .dropdown-item a:hover{
+    display:  run-in !important;
+} */
